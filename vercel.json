@@ -4,5 +4,5 @@
   "outputDirectory": "dist",
   "framework": null,
   "cleanUrls": true,
-  "rewrites": [{ "source": "/session/:id", "destination": "/session/[id].html" }]
+  "rewrites": [{ "source": "/session/:id", "destination": "/" }]
 }
